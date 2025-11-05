@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+.DS_Store
+coverage/
+.vercel/
+.render/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+ai_engine/.venv/
+ai_engine/venv/
+

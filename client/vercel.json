@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "builds": [{ "src": "package.json", "use": "@vercel/static-build", "config": { "distDir": "dist" } }],
+  "build": { "env": { "VITE_SERVER_URL": "https://your-render-server.onrender.com" } }
+}
+

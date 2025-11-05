@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: athlinet-server
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: CORS_ORIGIN
+        value: https://your-vercel-client.vercel.app
+      - key: AI_ENGINE_URL
+        value: https://athlinet-ai.up.railway.app
+

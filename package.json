@@ -1,0 +1,21 @@
+{
+  "name": "athlinet-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "workspaces": [
+    "client",
+    "server",
+    "ai_engine"
+  ],
+  "scripts": {
+    "dev": "concurrently -n CLIENT,SERVER,AI -c blue,green,magenta \"npm --prefix client run dev\" \"npm --prefix server run dev\" \"npm --prefix ai_engine run dev\"",
+    "install:all": "npm --prefix client install && npm --prefix server install && npm --prefix ai_engine install",
+    "build": "npm --prefix client run build",
+    "format": "echo 'Add formatter of choice (prettier/black)'"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
+
