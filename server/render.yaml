@@ -14,4 +14,4 @@ services:
         value: https://your-vercel-client.vercel.app
       - key: AI_ENGINE_URL
         value: https://athlinet-ai.up.railway.app
-
+napm star 
